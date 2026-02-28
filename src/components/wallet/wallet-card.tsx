@@ -7,25 +7,25 @@ import { ArrowUpRight, ArrowDownLeft, Wallet, Copy, History } from "lucide-react
 export function WalletCard() {
   return (
     <div className="space-y-4">
-      <Card className="bg-gradient-to-br from-primary to-violet-700 p-6 text-white border-none shadow-xl relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16 blur-3xl" />
+      <Card className="bg-gradient-to-br from-[#8B5CF6] to-[#6D28D9] p-8 text-white border-none shadow-2xl shadow-[#8B5CF6]/30 relative overflow-hidden rounded-[2rem]">
+        <div className="absolute top-0 right-0 w-48 h-48 bg-white/10 rounded-full -mr-24 -mt-24 blur-3xl" />
         <div className="relative z-10">
-          <div className="flex justify-between items-start mb-8">
+          <div className="flex justify-between items-start mb-10">
             <div className="space-y-1">
-              <p className="text-white/70 text-sm font-medium">Ваш баланс</p>
+              <p className="text-white/70 text-xs font-bold uppercase tracking-widest">Ваш баланс</p>
               <div className="flex items-baseline gap-2">
-                <h2 className="text-4xl font-bold">1,240.50</h2>
-                <span className="text-lg font-semibold opacity-80">MENTAL</span>
+                <h2 className="text-5xl font-black tracking-tight">1,240.50</h2>
+                <span className="text-lg font-bold opacity-80">MENTAL</span>
               </div>
             </div>
-            <div className="p-2 bg-white/20 rounded-xl">
-              <Wallet className="h-6 w-6" />
+            <div className="p-3 bg-white/20 rounded-2xl backdrop-blur-md">
+              <Wallet className="h-7 w-7" />
             </div>
           </div>
           
-          <div className="flex items-center gap-2 bg-black/20 self-start px-3 py-1.5 rounded-lg w-fit backdrop-blur-sm">
-            <span className="text-xs font-mono opacity-80">EQB...4v2n</span>
-            <Copy className="h-3 w-3 opacity-60 cursor-pointer" />
+          <div className="flex items-center gap-3 bg-black/30 self-start px-4 py-2 rounded-xl w-fit backdrop-blur-md border border-white/10">
+            <span className="text-xs font-mono font-bold tracking-wider">EQB...4v2n</span>
+            <Copy className="h-4 w-4 opacity-60 cursor-pointer hover:opacity-100 transition-opacity" />
           </div>
         </div>
       </Card>

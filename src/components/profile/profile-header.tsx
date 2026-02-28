@@ -32,15 +32,15 @@ export function ProfileHeader() {
         </Badge>
       </div>
 
-      <div className="flex w-full gap-3 pt-2">
-        <Button className="flex-1 rounded-xl font-bold bg-primary hover:bg-primary/90">
+      <div className="flex w-full gap-3 pt-4">
+        <Button className="flex-1 rounded-2xl h-12 font-bold bg-[#8B5CF6] hover:bg-[#8B5CF6]/90 shadow-lg shadow-[#8B5CF6]/20">
           Редактировать
         </Button>
-        <Button variant="outline" size="icon" className="rounded-xl border-border">
-          <Share2 className="h-4 w-4" />
+        <Button variant="outline" size="icon" className="rounded-2xl h-12 w-12 border-border/60 bg-card">
+          <Share2 className="h-5 w-5" />
         </Button>
-        <Button variant="outline" size="icon" className="rounded-xl border-border">
-          <Settings className="h-4 w-4" />
+        <Button variant="outline" size="icon" className="rounded-2xl h-12 w-12 border-border/60 bg-card">
+          <Settings className="h-5 w-5" />
         </Button>
       </div>
     </div>

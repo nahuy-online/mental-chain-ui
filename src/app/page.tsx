@@ -21,28 +21,28 @@ export default function MentalChainApp() {
     <main className="min-h-screen bg-background pb-32 max-w-md mx-auto relative shadow-2xl ring-1 ring-border">
       {activeTab === "feed" && (
         <div className="space-y-0">
-          <header className="sticky top-0 z-30 bg-background/80 backdrop-blur-md px-4 py-4 border-b border-border/50">
+          <header className="sticky top-0 z-30 bg-background/80 backdrop-blur-md px-6 py-6 border-b border-border/50">
             <div className="flex items-center justify-between">
-              <h1 className="text-2xl font-black italic tracking-tighter text-primary">MENTAL CHAIN</h1>
-              <div className="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold border border-primary/20">
+              <h1 className="text-2xl font-black italic tracking-tighter text-[#8B5CF6]">MENTAL CHAIN</h1>
+              <div className="bg-[#8B5CF6]/10 text-[#8B5CF6] px-3 py-1 rounded-full text-xs font-bold border border-[#8B5CF6]/20">
                 BETA
               </div>
             </div>
           </header>
 
           <section className="bg-muted/30 pb-2">
-            <div className="px-4 py-4 flex items-center justify-between">
-              <h2 className="text-sm font-bold uppercase tracking-widest text-muted-foreground">Топ специалистов</h2>
-              <button className="text-primary text-xs font-bold">Все</button>
+            <div className="px-6 py-4 flex items-center justify-between">
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.2em] text-muted-foreground/60">Топ специалистов</h2>
+              <button className="text-[#8B5CF6] text-xs font-bold">Все</button>
             </div>
             <SpecialistsRow />
           </section>
 
           <Tabs defaultValue="foryou" className="w-full">
-            <TabsList className="w-full justify-start px-4 h-12 bg-background border-b rounded-none sticky top-[73px] z-20 gap-6">
-              <TabsTrigger value="foryou" className="relative h-12 rounded-none border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0">Рекомендации</TabsTrigger>
-              <TabsTrigger value="following" className="relative h-12 rounded-none border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0">Подписки</TabsTrigger>
-              <TabsTrigger value="favorites" className="relative h-12 rounded-none border-b-2 border-transparent data-[state=active]:border-primary data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0">Избранное</TabsTrigger>
+            <TabsList className="w-full justify-start px-6 h-14 bg-background border-b rounded-none sticky top-[89px] z-20 gap-8">
+              <TabsTrigger value="foryou" className="relative h-14 rounded-none border-b-2 border-transparent data-[state=active]:border-[#8B5CF6] data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0 text-sm">Рекомендации</TabsTrigger>
+              <TabsTrigger value="following" className="relative h-14 rounded-none border-b-2 border-transparent data-[state=active]:border-[#8B5CF6] data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0 text-sm">Подписки</TabsTrigger>
+              <TabsTrigger value="favorites" className="relative h-14 rounded-none border-b-2 border-transparent data-[state=active]:border-[#8B5CF6] data-[state=active]:bg-transparent data-[state=active]:shadow-none font-bold px-0 text-sm">Избранное</TabsTrigger>
             </TabsList>
             <TabsContent value="foryou" className="p-4 space-y-4 m-0">
               <DispatchCard 

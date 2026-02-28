@@ -29,7 +29,7 @@ export function CreateDispatch() {
             </Button>
           </div>
           
-          <Button className="bg-primary hover:bg-primary/90 rounded-xl px-6 h-10 font-bold flex gap-2">
+          <Button className="bg-[#8B5CF6] hover:bg-[#8B5CF6]/90 rounded-2xl px-8 h-12 font-bold flex gap-2 shadow-lg shadow-[#8B5CF6]/20">
             Отправить посыл
             <Send className="h-4 w-4" />
           </Button>
