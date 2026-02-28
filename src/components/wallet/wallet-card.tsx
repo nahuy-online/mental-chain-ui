@@ -6,75 +6,45 @@ import { ArrowUpRight, ArrowDownLeft, Wallet, Copy, History } from "lucide-react
 
 export function WalletCard() {
   return (
-    <div className="space-y-4">
-      <Card className="bg-gradient-to-br from-[#8B5CF6] to-[#6D28D9] p-8 text-white border-none shadow-2xl shadow-[#8B5CF6]/30 relative overflow-hidden rounded-[2rem]">
-        <div className="absolute top-0 right-0 w-48 h-48 bg-white/10 rounded-full -mr-24 -mt-24 blur-3xl" />
+    <div className="space-y-5">
+      <Card className="bg-gradient-to-br from-[#8B5CF6] via-[#7C3AED] to-[#6D28D9] p-8 text-white border-none shadow-[0_20px_50px_rgba(139,92,246,0.3)] relative overflow-hidden rounded-[2.5rem]">
+        <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32 blur-[80px]" />
+        <div className="absolute bottom-0 left-0 w-48 h-48 bg-black/20 rounded-full -ml-24 -mb-24 blur-[60px]" />
+        
         <div className="relative z-10">
-          <div className="flex justify-between items-start mb-10">
-            <div className="space-y-1">
-              <p className="text-white/70 text-xs font-bold uppercase tracking-widest">Ваш баланс</p>
-              <div className="flex items-baseline gap-2">
-                <h2 className="text-5xl font-black tracking-tight">1,240.50</h2>
-                <span className="text-lg font-bold opacity-80">MENTAL</span>
+          <div className="flex justify-between items-start mb-12">
+            <div className="space-y-1.5">
+              <p className="text-white/60 text-[11px] font-black uppercase tracking-[0.2em]">Ваш баланс</p>
+              <div className="flex items-baseline gap-2.5">
+                <h2 className="text-5xl font-black tracking-tighter italic">1,240.50</h2>
+                <span className="text-lg font-black opacity-70 tracking-tight">MENTAL</span>
               </div>
             </div>
-            <div className="p-3 bg-white/20 rounded-2xl backdrop-blur-md">
-              <Wallet className="h-7 w-7" />
+            <div className="p-4 bg-white/15 rounded-2xl backdrop-blur-xl border border-white/10 shadow-lg">
+              <Wallet className="h-8 w-8 text-white" />
             </div>
           </div>
           
-          <div className="flex items-center gap-3 bg-black/30 self-start px-4 py-2 rounded-xl w-fit backdrop-blur-md border border-white/10">
-            <span className="text-xs font-mono font-bold tracking-wider">EQB...4v2n</span>
-            <Copy className="h-4 w-4 opacity-60 cursor-pointer hover:opacity-100 transition-opacity" />
+          <div className="flex items-center gap-3 bg-black/40 self-start px-5 py-2.5 rounded-2xl w-fit backdrop-blur-xl border border-white/5 shadow-inner">
+            <span className="text-xs font-mono font-black tracking-[0.15em] text-white/90">EQB...4v2n</span>
+            <Copy className="h-4 w-4 text-white/40 cursor-pointer hover:text-white transition-colors" />
           </div>
         </div>
       </Card>
 
-      <div className="grid grid-cols-2 gap-3">
-        <Button className="h-14 rounded-2xl bg-card hover:bg-accent text-foreground border-none shadow-sm flex items-center justify-center gap-2">
-          <div className="p-1.5 bg-emerald-500/10 rounded-lg">
-            <ArrowDownLeft className="h-5 w-5 text-emerald-500" />
+      <div className="grid grid-cols-2 gap-4">
+        <Button className="h-16 rounded-[1.5rem] bg-card hover:bg-muted text-foreground border border-border/40 shadow-sm flex items-center justify-center gap-3 group transition-all duration-300">
+          <div className="p-2 bg-emerald-500/10 rounded-xl group-hover:scale-110 transition-transform">
+            <ArrowDownLeft className="h-6 w-6 text-emerald-500" />
           </div>
-          <span className="font-bold">Пополнить</span>
+          <span className="font-black text-[15px] tracking-tight">Пополнить</span>
         </Button>
-        <Button className="h-14 rounded-2xl bg-card hover:bg-accent text-foreground border-none shadow-sm flex items-center justify-center gap-2">
-          <div className="p-1.5 bg-orange-500/10 rounded-lg">
-            <ArrowUpRight className="h-5 w-5 text-orange-500" />
+        <Button className="h-16 rounded-[1.5rem] bg-card hover:bg-muted text-foreground border border-border/40 shadow-sm flex items-center justify-center gap-3 group transition-all duration-300">
+          <div className="p-2 bg-[#F59E0B]/10 rounded-xl group-hover:scale-110 transition-transform">
+            <ArrowUpRight className="h-6 w-6 text-[#F59E0B]" />
           </div>
-          <span className="font-bold">Вывести</span>
+          <span className="font-black text-[15px] tracking-tight">Вывести</span>
         </Button>
-      </div>
-
-      <div className="bg-card rounded-2xl p-4 shadow-sm border-none">
-        <div className="flex items-center justify-between mb-4">
-          <h3 className="font-bold flex items-center gap-2">
-            <History className="h-4 w-4 text-primary" />
-            История транзакций
-          </h3>
-          <Button variant="link" className="text-primary text-xs h-auto p-0 font-semibold">Все</Button>
-        </div>
-        
-        <div className="space-y-4">
-          {[
-            { label: "Получено от ленты", amount: "+45.00", type: "in", date: "Сегодня, 14:20" },
-            { label: "Подписка на специалиста", amount: "-120.00", type: "out", date: "Вчера, 18:45" },
-          ].map((tx, i) => (
-            <div key={i} className="flex items-center justify-between">
-              <div className="flex items-center gap-3">
-                <div className={`p-2 rounded-xl ${tx.type === 'in' ? 'bg-emerald-500/10' : 'bg-muted'}`}>
-                  {tx.type === 'in' ? <ArrowDownLeft className="h-4 w-4 text-emerald-500" /> : <ArrowUpRight className="h-4 w-4 text-muted-foreground" />}
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-sm font-semibold">{tx.label}</span>
-                  <span className="text-[10px] text-muted-foreground">{tx.date}</span>
-                </div>
-              </div>
-              <span className={`text-sm font-bold ${tx.type === 'in' ? 'text-emerald-500' : 'text-foreground'}`}>
-                {tx.amount}
-              </span>
-            </div>
-          ))}
-        </div>
       </div>
     </div>
   );
